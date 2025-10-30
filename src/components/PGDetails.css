@@ -1,0 +1,224 @@
+/* 🌐 Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* 🧱 Base Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+.pg-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: 0.3s ease-in-out;
+  padding: 30px;
+}
+
+/* 🏷️ Header */
+.pg-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.pg-header h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.pg-location {
+  color: #666;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 🖼️ Main Layout */
+.pg-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+/* 📸 Image Section */
+.pg-image-box {
+  flex: 1 1 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pg-image {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.pg-image:hover {
+  transform: scale(1.03);
+}
+
+.no-image {
+  background-color: #ececec;
+  color: #888;
+  width: 100%;
+  height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+/* 📋 Info Section */
+.pg-info {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pg-price {
+  color: #0077ff;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.pg-info p {
+  color: #444;
+  font-size: 1rem;
+}
+
+.pg-info strong {
+  color: #111;
+}
+
+/* 🧭 Buttons */
+.pg-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.btn {
+  flex: 1 1 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  color: #fff;
+  text-align: center;
+}
+
+.btn.call {
+  background: #007bff;
+}
+
+.btn.whatsapp {
+  background: #25d366;
+}
+
+.btn.map {
+  background: #ffb400;
+  color: #222;
+}
+
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* 👤 Owner + Review Section */
+.pg-extra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 25px;
+}
+
+.pg-owner,
+.pg-reviews {
+  flex: 1 1 45%;
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.pg-owner h3,
+.pg-reviews h3 {
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 600;
+  border-left: 4px solid #007bff;
+  padding-left: 8px;
+}
+
+.pg-owner p {
+  color: #555;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.pg-reviews .stars {
+  display: flex;
+  gap: 6px;
+  color: #ffb400;
+  margin-bottom: 8px;
+}
+
+.review-text {
+  color: #444;
+  font-style: italic;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 900px) {
+  .pg-main {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .pg-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .pg-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .pg-info p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    flex: 1 1 100%;
+  }
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #007bff;
+  padding: 40px;
+}

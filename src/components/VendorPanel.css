@@ -1,0 +1,132 @@
+.vendor-dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+.vendor-header {
+  text-align: center;
+  border-bottom: 2px solid #f1f1f1;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.vendor-header h1 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.vendor-section {
+  margin-bottom: 25px;
+}
+
+.vendor-section h2 {
+  color: #4a4a4a;
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 10px 20px;
+}
+
+label {
+  font-weight: 600;
+  color: #555;
+  align-self: center;
+}
+
+input,
+textarea {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+input:disabled,
+textarea:disabled {
+  background: #f8f8f8;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.vendor-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.edit-btn {
+  background: #007bff;
+  color: white;
+}
+
+.save-btn {
+  background: #28a745;
+  color: white;
+}
+
+.cancel-btn {
+  background: #dc3545;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #28a745;
+}
+
+.array-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.add-btn,
+.remove-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.add-btn {
+  background-color: #8e44ad;
+  color: white;
+  margin-top: 10px;
+}
+
+.remove-btn {
+  background-color: #e74c3c;
+  color: white;
+}

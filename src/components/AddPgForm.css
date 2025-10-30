@@ -1,0 +1,93 @@
+.pg-form-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 35px;
+  background: linear-gradient(120deg, #e0f7fa, #fff3e0);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  font-family: "Poppins", sans-serif;
+}
+
+.pg-form-title {
+  text-align: center;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #1976d2;
+  margin-bottom: 25px;
+}
+
+.pg-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.pg-form input,
+.pg-form select,
+.pg-form textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #90caf9;
+  border-radius: 10px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.pg-form input:focus,
+.pg-form select:focus,
+.pg-form textarea:focus {
+  border-color: #1976d2;
+  outline: none;
+  background-color: #e3f2fd;
+}
+
+textarea {
+  grid-column: span 2;
+  height: 100px;
+}
+
+.same-whatsapp {
+  display: flex;
+  gap: 10px;
+}
+
+.same-whatsapp button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.checkbox-group {
+  grid-column: span 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.pg-submit-btn {
+  grid-column: span 2;
+  padding: 14px;
+  background: linear-gradient(90deg, #43a047, #66bb6a);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pg-submit-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #2e7d32, #43a047);
+}
+
+.pg-status {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #d32f2f;
+}
